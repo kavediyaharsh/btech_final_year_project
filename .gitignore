@@ -1,0 +1,31 @@
+# MATLAB
+*.asv
+*.m~
+*.mlx.autosave
+slprj/
+codegen/
+*.mex*
+*.p
+*.fig
+
+# Generated MAT files
+*.mat
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Temporary files
+temp/
+tmp/
+
+# MATLAB autosave
+autosave/
+
+# OS files
+Thumbs.db
